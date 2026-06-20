@@ -232,9 +232,3 @@ Potential future enhancements:
 - Cloud-based deployment
 
 ---
-
-## Author
-
-Mohit Bagh
-
-Aspiring Data Engineer focused on building end-to-end data systems, analytics pipelines, and scalable data infrastructure.
